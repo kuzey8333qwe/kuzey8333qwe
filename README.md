@@ -1,10 +1,15 @@
-Merhaba, ben Kuzey. Bu GitHub profilinde, merakım olan siber güvenlik ve düşük seviyeli programlama yolculuğumda karşıma çıkan sorunları nasıl çözdüğümü ve projelendirdiğimi göreceksiniz. Elimden geldiğince de açık kaynak projelere katkıda bulunmaya çalışıyorum.
-## İletişim
-epickuzey3@gmail.com 
-adresini kullanabilirsiniz.
+Merhaba, ben Kuzey. Bu GitHub profilinde, merakım olan siber güvenlik ve düşük seviyeli programlama yolculuğumda karşıma çıkan sorunları nasıl çözdüğümü ve projelendirdiğimi göreceksiniz.
+
+## Eğitim
+- Bilgisayar Programcılığı (ön lisans)
+
 ## Teknolojiler
-İlgilendiğim teknolojiler ve diller 
-- Python Veri Bilimi 
-- C
-- C++
-- MySQL
+- **Diller:** C, C++, C#
+- **Veritabanı:** MySQL
+- **Araçlar:** Git, Linux/Shell, Visual Studio, Claude Code (AI destekli geliştirme)
+
+## Şu an
+C++'ı bellek ve derleme detaylarına inerek öğreniyorum.
+
+## İletişim
+epickuzey3@gmail.com
